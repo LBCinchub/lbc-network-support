@@ -32,7 +32,7 @@ export default function Support() {
       <header className="bg-white border-b border-gray-100 sticky top-0 z-40">
         <div className="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
           <div className="flex items-center gap-3">
-            <SupportLogo size="md" />
+            <SupportLogo size="lg" />
             <span className="font-semibold text-gray-900">Support Center</span>
           </div>
           <nav className="hidden md:flex items-center gap-6 text-sm text-gray-600">
@@ -117,7 +117,7 @@ export default function Support() {
       <footer className="bg-gray-50 border-t border-gray-100 py-8 px-4">
         <div className="max-w-6xl mx-auto text-center">
           <div className="flex justify-center mb-4">
-            <SupportLogo size="md" />
+            <SupportLogo size="xl" />
           </div>
           <p className="text-sm text-gray-500">© 2026 LBC Network. All rights reserved.</p>
           <div className="flex justify-center gap-6 mt-4 text-sm text-gray-400">
