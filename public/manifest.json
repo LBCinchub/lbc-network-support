@@ -9,8 +9,8 @@
   "theme_color": "#ffffff",
   "icons": [
     {
-      "src": "/lbc-support.png?v=1",
-      "sizes": "1200x1200",
+      "src": "/brand/lbc-support-logo-transparent.png?v=1",
+      "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     }
