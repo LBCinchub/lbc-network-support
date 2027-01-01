@@ -86,3 +86,32 @@
     @apply bg-background text-foreground;
   }
 }
+/* Breathing glow for the central SupportLogo (see
+   src/components/branding/SupportLogo.jsx). Slow, calm ~4s ease-in-out
+   swell of brightness + a soft blue/cyan drop-shadow — tuned subtle for
+   this light-themed site (shadow swell, not a bright halo). */
+@keyframes support-logo-breathe {
+  0%,
+  100% {
+    filter: brightness(1)
+      drop-shadow(0 0 2px rgba(37, 99, 235, 0.18))
+      drop-shadow(0 0 6px rgba(34, 211, 238, 0.12));
+  }
+  50% {
+    filter: brightness(1.12)
+      drop-shadow(0 0 6px rgba(37, 99, 235, 0.35))
+      drop-shadow(0 0 14px rgba(34, 211, 238, 0.25));
+  }
+}
+
+.support-logo-breathe {
+  animation: support-logo-breathe 4s ease-in-out infinite;
+  will-change: filter;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .support-logo-breathe {
+    animation: none;
+    filter: none;
+  }
+}
